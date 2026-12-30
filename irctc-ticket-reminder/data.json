@@ -1,0 +1,745 @@
+{
+ "format": 1,
+ "checked": "2026-12-30",
+ "advanceDays": 60,
+ "opening": "08:00",
+ "tatkalAc": "10:00",
+ "tatkalSleeper": "11:00",
+ "note": "Opening day online booking is only for Aadhaar-verified IRCTC accounts.",
+ "festivals": [
+  {
+   "date": "2027-01-14",
+   "name": "Bhogi"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Pongal"
+  },
+  {
+   "date": "2027-01-16",
+   "name": "Thiruvalluvar Day"
+  },
+  {
+   "date": "2027-01-17",
+   "name": "Uzhavar Thirunal"
+  },
+  {
+   "date": "2027-01-22",
+   "name": "Thai Poosam"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivaratri"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "Ramzan"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Panguni Uthiram"
+  },
+  {
+   "date": "2027-03-23",
+   "name": "Holi"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Easter"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Telugu New Year"
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Rama Navami"
+  },
+  {
+   "date": "2027-04-19",
+   "name": "Mahaveer Jayanthi"
+  },
+  {
+   "date": "2027-04-20",
+   "name": "Chitra Pournami"
+  },
+  {
+   "date": "2027-05-17",
+   "name": "Bakrid"
+  },
+  {
+   "date": "2027-05-20",
+   "name": "Vaikasi Visakam"
+  },
+  {
+   "date": "2027-06-15",
+   "name": "Muharram"
+  },
+  {
+   "date": "2027-08-02",
+   "name": "Aadi Amavasai"
+  },
+  {
+   "date": "2027-08-03",
+   "name": "Aadi Perukku"
+  },
+  {
+   "date": "2027-08-13",
+   "name": "Varalakshmi Vratam"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "Milad-un-Nabi"
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Avani Avittam"
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Krishna Jayanthi"
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Vinayakar Chathurthi"
+  },
+  {
+   "date": "2027-09-30",
+   "name": "Navaratri begins"
+  },
+  {
+   "date": "2027-10-08",
+   "name": "Ayutha Pooja"
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Vijaya Dasami"
+  },
+  {
+   "date": "2027-10-28",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Guru Nanak Jayanthi"
+  },
+  {
+   "date": "2027-12-11",
+   "name": "Karthigai Deepam"
+  },
+  {
+   "date": "2028-01-08",
+   "name": "Vaikunta Ekadasi"
+  },
+  {
+   "date": "2028-01-14",
+   "name": "Bhogi"
+  },
+  {
+   "date": "2028-01-15",
+   "name": "Pongal"
+  },
+  {
+   "date": "2028-01-16",
+   "name": "Thiruvalluvar Day"
+  },
+  {
+   "date": "2028-01-17",
+   "name": "Uzhavar Thirunal"
+  },
+  {
+   "date": "2028-02-09",
+   "name": "Thai Poosam"
+  },
+  {
+   "date": "2028-02-23",
+   "name": "Maha Shivaratri"
+  },
+  {
+   "date": "2028-02-27",
+   "name": "Ramzan"
+  },
+  {
+   "date": "2028-03-11",
+   "name": "Holi"
+  },
+  {
+   "date": "2028-04-08",
+   "name": "Panguni Uthiram"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2028-05-06",
+   "name": "Bakrid"
+  },
+  {
+   "date": "2028-05-08",
+   "name": "Chitra Pournami"
+  },
+  {
+   "date": "2028-06-04",
+   "name": "Muharram"
+  },
+  {
+   "date": "2028-07-22",
+   "name": "Aadi Amavasai"
+  },
+  {
+   "date": "2028-08-02",
+   "name": "Aadi Perukku"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Varalakshmi Vratam"
+  },
+  {
+   "date": "2028-08-04",
+   "name": "Milad-un-Nabi"
+  },
+  {
+   "date": "2028-08-13",
+   "name": "Krishna Jayanthi"
+  },
+  {
+   "date": "2028-08-23",
+   "name": "Vinayakar Chathurthi"
+  },
+  {
+   "date": "2028-09-26",
+   "name": "Ayutha Pooja"
+  },
+  {
+   "date": "2028-09-27",
+   "name": "Vijaya Dasami"
+  },
+  {
+   "date": "2028-10-17",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2028-12-01",
+   "name": "Karthigai Deepam"
+  },
+  {
+   "date": "2028-12-27",
+   "name": "Vaikunta Ekadasi"
+  },
+  {
+   "date": "2029-01-13",
+   "name": "Bhogi"
+  },
+  {
+   "date": "2029-01-14",
+   "name": "Pongal"
+  },
+  {
+   "date": "2029-01-15",
+   "name": "Thiruvalluvar Day"
+  },
+  {
+   "date": "2029-01-16",
+   "name": "Uzhavar Thirunal"
+  },
+  {
+   "date": "2029-01-30",
+   "name": "Thai Poosam"
+  },
+  {
+   "date": "2029-02-11",
+   "name": "Maha Shivaratri"
+  },
+  {
+   "date": "2029-02-15",
+   "name": "Ramzan"
+  },
+  {
+   "date": "2029-03-01",
+   "name": "Holi"
+  },
+  {
+   "date": "2029-03-29",
+   "name": "Panguni Uthiram"
+  },
+  {
+   "date": "2029-03-30",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2029-04-25",
+   "name": "Bakrid"
+  },
+  {
+   "date": "2029-04-28",
+   "name": "Chitra Pournami"
+  },
+  {
+   "date": "2029-05-25",
+   "name": "Muharram"
+  },
+  {
+   "date": "2029-07-25",
+   "name": "Milad-un-Nabi"
+  },
+  {
+   "date": "2029-08-02",
+   "name": "Aadi Perukku"
+  },
+  {
+   "date": "2029-08-10",
+   "name": "Aadi Amavasai"
+  },
+  {
+   "date": "2029-08-24",
+   "name": "Varalakshmi Vratam"
+  },
+  {
+   "date": "2029-09-01",
+   "name": "Krishna Jayanthi"
+  },
+  {
+   "date": "2029-09-11",
+   "name": "Vinayakar Chathurthi"
+  },
+  {
+   "date": "2029-10-15",
+   "name": "Ayutha Pooja"
+  },
+  {
+   "date": "2029-10-16",
+   "name": "Vijaya Dasami"
+  },
+  {
+   "date": "2029-11-05",
+   "name": "Deepavali"
+  },
+  {
+   "date": "2029-11-21",
+   "name": "Karthigai Deepam"
+  },
+  {
+   "date": "2029-12-16",
+   "name": "Vaikunta Ekadasi"
+  }
+ ],
+ "erodeToChennai": [
+  [
+   "12672",
+   "Nilagiri SF Express",
+   "00:05",
+   "06:25",
+   "daily",
+   "1A 2A 3A 3E SL",
+   "Chennai Central"
+  ],
+  [
+   "12674",
+   "Cheran SF Express",
+   "00:30",
+   "07:00",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12624",
+   "Trivandrum Chennai SF Mail",
+   "01:30",
+   "07:45",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12686",
+   "Mangaluru Chennai SF Express",
+   "01:50",
+   "08:05",
+   "daily",
+   "1A 2A 3A 3E SL",
+   "Chennai Central"
+  ],
+  [
+   "20493",
+   "Madurai Chandigarh SF Express",
+   "03:05",
+   "09:10",
+   "14?",
+   "2A 3A 3E SL",
+   "Perambur"
+  ],
+  [
+   "12696",
+   "Trivandrum Chennai SF Express",
+   "03:40",
+   "10:00",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "22208",
+   "Chennai SF AC Express",
+   "04:15",
+   "10:25",
+   "14?",
+   "1A 2A 3A",
+   "Chennai Central"
+  ],
+  [
+   "20644",
+   "Chennai Vande Bharat",
+   "07:15",
+   "11:50",
+   "124567",
+   "CC EC",
+   "Chennai Central"
+  ],
+  [
+   "12680",
+   "Chennai SF Intercity",
+   "07:50",
+   "13:45",
+   "daily",
+   "2S CC",
+   "Chennai Central"
+  ],
+  [
+   "16601",
+   "Amrit Bharat (JBN",
+   "Chennai Central"
+  ],
+  [
+   "22638",
+   "West Coast SF Express",
+   "09:05",
+   "16:00",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "06028",
+   "PTJ Chennai Special",
+   "09:25",
+   "16:45",
+   "457?",
+   "2S CC",
+   "Chennai Central"
+  ],
+  [
+   "18190",
+   "Ernakulam Tata Express",
+   "13:15",
+   "19:45",
+   "daily",
+   "2A 3A 3E SL",
+   "Perambur"
+  ],
+  [
+   "13352",
+   "Alappuzha Dhanbad Express",
+   "14:00",
+   "21:40",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12244",
+   "Coimbatore Chennai Shatabdi",
+   "16:30",
+   "21:50",
+   "134567?",
+   "CC EC",
+   "Chennai Central"
+  ],
+  [
+   "12676",
+   "Kovai SF Express",
+   "16:45",
+   "22:45",
+   "daily",
+   "2S CC",
+   "Chennai Central"
+  ],
+  [
+   "22648",
+   "Trivandrum Korba SF Express",
+   "17:05",
+   "23:05",
+   "14?",
+   "2A 3A 3E SL",
+   "Chennai Central"
+  ],
+  [
+   "16160",
+   "Mangaluru Chennai Express",
+   "18:05",
+   "03:35",
+   "daily",
+   "2S SL 3A 2A",
+   "Chennai Egmore"
+  ],
+  [
+   "06120",
+   "Kollam Chennai Special",
+   "20:30",
+   "03:30",
+   "4",
+   "3E",
+   "Chennai Central"
+  ],
+  [
+   "22650",
+   "Yercaud SF Express",
+   "21:45",
+   "04:25",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "22640",
+   "Chennai SF Express",
+   "23:10",
+   "05:15",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12602",
+   "Mangaluru Chennai Mail",
+   "23:40",
+   "06:10",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ]
+ ],
+ "chennaiToErode": [
+  [
+   "22642",
+   "Shalimar Trivandrum SF Express",
+   "03:05",
+   "08:40",
+   "24?",
+   "2A 3A 3E SL",
+   "Perambur"
+  ],
+  [
+   "12675",
+   "Kovai SF Express",
+   "06:10",
+   "12:00",
+   "daily",
+   "2S CC",
+   "Chennai Central"
+  ],
+  [
+   "12243",
+   "Chennai Coimbatore Shatabdi",
+   "07:15",
+   "12:15",
+   "134567?",
+   "CC EC",
+   "Chennai Central"
+  ],
+  [
+   "12970",
+   "Jaipur Coimbatore Express",
+   "08:40",
+   "14:30",
+   "4",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "22670",
+   "Patna Ernakulam Express",
+   "09:10",
+   "15:00",
+   "4",
+   "2A 3A SL",
+   "Perambur"
+  ],
+  [
+   "18189",
+   "Tata Ernakulam Express",
+   "12:25",
+   "19:20",
+   "daily",
+   "2A 3A 3E SL",
+   "Perambur"
+  ],
+  [
+   "22637",
+   "West Coast SF Express",
+   "13:25",
+   "19:45",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "07199",
+   "CHZ Kollam Special",
+   "14:05",
+   "21:15",
+   "4",
+   "2A 3A SL",
+   "Perambur"
+  ],
+  [
+   "08311",
+   "Sambalpur PTJ Special",
+   "14:10",
+   "21:15",
+   "4",
+   "1A 2A 3A SL",
+   "Perambur"
+  ],
+  [
+   "20643",
+   "Coimbatore Vande Bharat",
+   "14:15",
+   "18:37",
+   "124567",
+   "CC EC",
+   "Chennai Central"
+  ],
+  [
+   "12679",
+   "Coimbatore SF Intercity",
+   "14:30",
+   "20:10",
+   "daily",
+   "2S CC",
+   "Chennai Central"
+  ],
+  [
+   "12695",
+   "Chennai Trivandrum SF Express",
+   "15:20",
+   "21:00",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12685",
+   "Chennai Mangaluru SF Express",
+   "16:20",
+   "22:05",
+   "daily",
+   "1A 2A 3A 3E SL",
+   "Chennai Central"
+  ],
+  [
+   "06027",
+   "Chennai PTJ Special",
+   "17:45",
+   "00:05",
+   "457",
+   "2S CC",
+   "Chennai Central"
+  ],
+  [
+   "12623",
+   "Chennai Trivandrum SF Mail",
+   "19:30",
+   "00:50",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12601",
+   "Chennai Mangaluru SF Mail",
+   "20:10",
+   "01:50",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "22639",
+   "Alleppey SF Express",
+   "20:55",
+   "02:15",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "12671",
+   "Nilagiri SF Express",
+   "21:05",
+   "02:55",
+   "daily",
+   "1A 2A 3A 3E SL",
+   "Chennai Central"
+  ],
+  [
+   "12673",
+   "Cheran SF Express",
+   "22:00",
+   "03:45",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "22649",
+   "Yercaud SF Express",
+   "23:00",
+   "05:50",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ],
+  [
+   "16159",
+   "Chennai Mangaluru Express",
+   "23:10",
+   "07:35",
+   "daily",
+   "2S SL 3A 2A",
+   "Chennai Egmore"
+  ],
+  [
+   "22647",
+   "Korba Trivandrum SF Express",
+   "23:10",
+   "04:50",
+   "47?",
+   "2A 3A 3E SL",
+   "Chennai Central"
+  ],
+  [
+   "06117",
+   "Chennai Kollam Special",
+   "23:40",
+   "06:05",
+   "4",
+   "1A 2A 3A SL",
+   "Chennai Egmore"
+  ],
+  [
+   "13351",
+   "Dhanbad Alappuzha Express",
+   "23:45",
+   "05:50",
+   "daily",
+   "1A 2A 3A SL",
+   "Chennai Central"
+  ]
+ ]
+}
