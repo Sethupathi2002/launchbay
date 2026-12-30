@@ -8,7 +8,7 @@ Android apps, ready to install. This repository holds only installable files and
 | --- | --- | --- | --- |
 | BookBell | `bookbell` | v13.0 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/bookbell-v13.0/bookbell-v13.0.apk) |
 | CineCircle | `cinecircle` | v2.0 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v2.0.apk) ([notice](cinecircle/NOTICE.md)) |
-| Kural (test build) | `kural` | v0.1 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/kural-v0.1/kural-v0.1.apk) ([notice](kural/NOTICE.md)) |
+| Kural (test build) | `kural` | v0.1 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/kural/kural-v0.1.apk) ([notice](kural/NOTICE.md)) |
 | Nalam Unavu | `nalam-unavu` | v1.1 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/nalam-unavu-v1.1/nalam-unavu-v1.1.apk) |
 
 ## Installing
@@ -32,5 +32,6 @@ Do not rely on GitHub's "latest release" label: it is the newest release of any 
 3. If the app updates itself, add `<id>/latest.json` with `package`, `versionCode`, `versionName`, `apkUrl` and `sha256`, and have the app read only that file. Raise `versionCode` for every release and sign every release with the same key.
 
 CineCircle keeps its APK in `cinecircle/` instead of attaching it to a release.
+Kural also keeps its APK in `kural/`.
 
 BookBell was first published as Train Ticket Reminder. Its update file stays at `irctc-ticket-reminder/latest.json` so that installed copies keep receiving updates.
