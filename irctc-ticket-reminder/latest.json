@@ -1,7 +1,7 @@
 {
     "package":  "com.irctcreminder.app",
-    "versionCode":  9,
-    "versionName":  "9.0",
-    "apkUrl":  "https://github.com/Sethupathi2002/launchbay/releases/download/bookbell-v9.0/bookbell-v9.0.apk",
-    "sha256":  "1cccb4bc154946079483d844f231e92b22306015f35877526e1ec1ad7f35c0d5"
+    "versionCode":  10,
+    "versionName":  "10.0",
+    "apkUrl":  "https://github.com/Sethupathi2002/launchbay/releases/download/bookbell-v10.0/bookbell-v10.0.apk",
+    "sha256":  "b91a17989d364591dc62ef3f65c03d0ce05db09fb73c8e4b14ea9f6a187674ab"
 }
