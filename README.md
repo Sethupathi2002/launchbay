@@ -7,6 +7,7 @@ Android apps, ready to install. This repository holds only installable files and
 | App | ID | Latest | Download |
 | --- | --- | --- | --- |
 | BookBell | `bookbell` | v9.0 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/bookbell-v9.0/bookbell-v9.0.apk) |
+| CineCircle | `cinecircle` | v1.0 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v1.0.apk) |
 
 ## Installing
 Download the APK on an Android phone, open it, and allow installing from that source. Apps that check for updates will offer newer versions themselves; Android asks you to confirm each one.
@@ -27,5 +28,7 @@ Do not rely on GitHub's "latest release" label: it is the newest release of any 
 1. Choose a short ID in lowercase with hyphens, and add a row to the table above.
 2. Publish a release named as above with the APK attached.
 3. If the app updates itself, add `<id>/latest.json` with `package`, `versionCode`, `versionName`, `apkUrl` and `sha256`, and have the app read only that file. Raise `versionCode` for every release and sign every release with the same key.
+
+CineCircle keeps its APK in `cinecircle/` instead of attaching it to a release.
 
 BookBell was first published as Train Ticket Reminder. Its update file stays at `irctc-ticket-reminder/latest.json` so that installed copies keep receiving updates.
