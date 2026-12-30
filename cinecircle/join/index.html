@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Join on CineCircle</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #111114; color: #EDEBF0;
+         font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+  main { width: min(320px, 90vw); }
+  #code { display: block; margin: 16px 0 24px; font-size: 44px; font-weight: 700; letter-spacing: .14em; color: #C3A6D8; }
+  button, a.button { box-sizing: border-box; display: block; width: 100%; margin-top: 12px; padding: 14px; border-radius: 999px;
+         border: 1px solid #C3A6D8; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+  button { background: #C3A6D8; color: #1E1426; }
+  a.button { color: #C3A6D8; }
+  p, a.small { color: #A19DAA; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Join on CineCircle</h1>
+  <div id="found" hidden>
+    <span id="code"></span>
+    <button id="copy" type="button">Copy code</button>
+    <a id="open" class="button">Open in CineCircle</a>
+  </div>
+  <p id="missing">This link has no room code. Ask your friend to share it again.</p>
+  <p><a class="small" href="https://github.com/Sethupathi2002/launchbay#apps">Don't have the app? Download it.</a></p>
+</main>
+<script>
+  // The code is after '#', so it never reaches a server. Same letters as the app uses for room codes.
+  const code = location.hash.slice(1).toUpperCase();
+  if (/^[A-Z0-9]{6}$/.test(code)) {
+    document.getElementById('missing').hidden = true;
+    document.getElementById('found').hidden = false;
+    document.getElementById('code').textContent = code;
+    document.getElementById('open').href = 'cinecircle://join/' + code;
+    const copy = document.getElementById('copy');
+    copy.addEventListener('click', () => navigator.clipboard.writeText(code)
+      .then(() => copy.textContent = 'Copied')
+      .catch(() => copy.textContent = 'Press and hold the code to copy'));
+  }
+  addEventListener('hashchange', () => location.reload());
+</script>
+</body>
+</html>
