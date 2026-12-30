@@ -23,10 +23,10 @@
   <div id="found" hidden>
     <span id="code"></span>
     <button id="copy" type="button">Copy code</button>
-    <a id="open" class="button">Open in CineCircle</a>
+    <a id="open" class="button">Join in CineCircle</a>
   </div>
   <p id="missing">This link has no room code. Ask your friend to share it again.</p>
-  <p><a class="small" href="https://github.com/Sethupathi2002/launchbay#apps">Don't have the app? Download it.</a></p>
+  <p><a class="small" href="https://github.com/Sethupathi2002/launchbay/releases?q=CineCircle">Don't have the app? Download it.</a></p>
 </main>
 <script>
   // The code is after '#', so it never reaches a server. Same letters as the app uses for room codes.
@@ -35,7 +35,17 @@
     document.getElementById('missing').hidden = true;
     document.getElementById('found').hidden = false;
     document.getElementById('code').textContent = code;
-    document.getElementById('open').href = 'cinecircle://join/' + code;
+    // Android opens the app, or the download page when the app is not installed.
+    const releases = 'https://github.com/Sethupathi2002/launchbay/releases?q=CineCircle';
+    const join = 'intent://join/' + code + '#Intent;scheme=cinecircle;package=app.cinecircle;S.browser_fallback_url='
+      + encodeURIComponent(releases) + ';end';
+    const android = /Android/i.test(navigator.userAgent);
+    document.getElementById('open').href = android ? join : releases;
+    // Try straight away. Some browsers only allow it from a tap, and then the button above does it.
+    if (android && !sessionStorage.getItem(code)) {
+      sessionStorage.setItem(code, '1');
+      location.href = join;
+    }
     const copy = document.getElementById('copy');
     copy.addEventListener('click', () => navigator.clipboard.writeText(code)
       .then(() => copy.textContent = 'Copied')
