@@ -7,7 +7,7 @@ Android apps, ready to install. This repository holds only installable files and
 | App | ID | Latest | Download |
 | --- | --- | --- | --- |
 | BookBell | `bookbell` | v10.0 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/bookbell-v10.0/bookbell-v10.0.apk) |
-| CineCircle | `cinecircle` | v1.7 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v1.7.apk) ([notice](cinecircle/NOTICE.md)) |
+| CineCircle | `cinecircle` | v1.8 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v1.8.apk) ([notice](cinecircle/NOTICE.md)) |
 
 ## Installing
 Download the APK on an Android phone, open it, and allow installing from that source. Apps that check for updates will offer newer versions themselves; Android asks you to confirm each one.
