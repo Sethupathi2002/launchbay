@@ -1,7 +1,7 @@
 {
   "package": "app.cinecircle",
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v1.8.apk",
-  "sha256": "c033102c18b0068c7307e9eb924579ef7cc9cf4176e1e2ef2705fd96ff02019d"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v1.9.apk",
+  "sha256": "659c22b13a9a430cb5f1118eadc4a64eb47887772d07e76d347079ff73d04fbf"
 }
