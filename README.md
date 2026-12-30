@@ -9,7 +9,7 @@ Android apps, ready to install. This repository holds only installable files and
 | BookBell | `bookbell` | v13.0 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/bookbell-v13.0/bookbell-v13.0.apk) |
 | CineCircle | `cinecircle` | v2.0 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/cinecircle/cinecircle-v2.0.apk) ([notice](cinecircle/NOTICE.md)) |
 | Kural (test build) | `kural` | v0.1 | [Download](https://raw.githubusercontent.com/Sethupathi2002/launchbay/main/kural/kural-v0.1.apk) ([notice](kural/NOTICE.md)) |
-| Nalam Unavu | `nalam-unavu` | v1.3 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/nalam-unavu-v1.3/nalam-unavu-v1.3.apk) |
+| Nalam Unavu | `nalam-unavu` | v1.4 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/nalam-unavu-v1.4/nalam-unavu-v1.4.apk) |
 
 ## Installing
 Download the APK on an Android phone, open it, and allow installing from that source. Apps that check for updates will offer newer versions themselves; Android asks you to confirm each one.
