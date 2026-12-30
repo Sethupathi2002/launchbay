@@ -6,7 +6,7 @@ Android apps, ready to install. This repository holds only installable files and
 
 | App | ID | Latest | Download |
 | --- | --- | --- | --- |
-| Train Ticket Reminder | `irctc-ticket-reminder` | - | - |
+| Train Ticket Reminder | `irctc-ticket-reminder` | v8.0 | [Download](https://github.com/Sethupathi2002/launchbay/releases/download/irctc-ticket-reminder-v8.0/irctc-ticket-reminder-v8.0.apk) |
 
 ## Installing
 Download the APK on an Android phone, open it, and allow installing from that source. Apps that check for updates will offer newer versions themselves; Android asks you to confirm each one.
